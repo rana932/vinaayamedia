@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinaaya Media - Stories that nurture goodness, awaken wisdom, and connect hearts to our roots.</title>
+    <meta name="description" content="Discover colorful, engaging Indian mythology stories for kids aged 6-12, teaching kindness, courage, and wisdom.">
+    <meta name="keywords" content="children's books, Indian mythology, kids stories, educational stories, Vinaaya Media">
+    <meta name="author" content="Jaya Kirran Singh">
+    <!-- Open Graph Tags for Social Sharing -->
+    <meta property="og:title" content="Vinaaya Media - Magical Stories for Kids">
+    <meta property="og:description" content="Explore vibrant Indian mythology stories for children, filled with wisdom and adventure.">
+    <meta property="og:image" content="https://your-site-name.netlify.app/og-image.jpg"> <!-- Replace with actual image URL -->
+    <meta property="og:url" content="https://your-site-name.netlify.app">
+    <meta property="og:type" content="website">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        h1, h2, h3, .playful {
+            font-family: 'Baloo 2', cursive;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .hero-pattern {
+            background-color: #FEF3C7;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23FCD34D' fill-opacity='0.15'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .book-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .book-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body class="bg-amber-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <span class="text-3xl">📚</span>
+                    <span class="ml-2 text-2xl font-bold text-purple-600 playful">Vinaaya Media</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-purple-600 transition" aria-label="Go to Home section">Home</a>
+                    <a href="#mission" class="text-gray-700 hover:text-purple-600 transition" aria-label="Go to Mission section">Mission</a>
+                    <a href="#books" class="text-gray-700 hover:text-purple-600 transition" aria-label="Go to Books section">Books</a>
+                    <a href="#author" class="text-gray-700 hover:text-purple-600 transition" aria-label="Go to Author section">Author</a>
+                    <a href="#contact" class="text-gray-700 hover:text-purple-600 transition" aria-label="Go to Contact section">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700" aria-label="Toggle mobile menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded" aria-label="Go to Home section">Home</a>
+                <a href="#mission" class="block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded" aria-label="Go to Mission section">Mission</a>
+                <a href="#books" class="block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded" aria-label="Go to Books section">Books</a>
+                <a href="#author" class="block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded" aria-label="Go to Author section">Author</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:bg-purple-50 rounded" aria-label="Go to Contact section">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern min-h-screen flex items-center relative overflow-hidden">
+        <div class="absolute top-10 left-10 text-6xl floating">⭐</div>
+        <div class="absolute top-20 right-20 text-5xl floating" style="animation-delay: 0.5s">☁️</div>
+        <div class="absolute bottom-20 left-1/4 text-4xl floating" style="animation-delay: 1s">✨</div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h1 class="text-5xl md:text-7xl font-bold text-purple-700 mb-6 leading-tight">
+                        Ancient myths, <span class="text-amber-500">retold with magic for modern kids!</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-gray-700 mb-8">
+                        A collection of Indian tales that teach kindness, courage, and wisdom. 🌟
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#books" class="bg-purple-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-purple-700 transition shadow-lg text-center" aria-label="Explore our books">
+                            Explore Books 📖
+                        </a>
+                        <a href="#contact" class="bg-white text-purple-600 px-8 py-4 rounded-full text-lg font-semibold hover:bg-purple-50 transition shadow-lg border-2 border-purple-600 text-center" aria-label="Contact us">
+                            Get in Touch ✉️
+                        </a>
+                    </div>
+                </div>
+                <div class="fade-in flex justify-center">
+                    <div class="relative">
+                        <div class="w-80 h-96 bg-gradient-to-br from-purple-400 to-pink-400 rounded-3xl shadow-2xl transform rotate-3 flex items-center justify-center">
+                            <div class="text-center text-white p-8">
+                                <div class="text-8xl mb-4">🌈</div>
+                                <h3 class="text-3xl font-bold mb-2">Amazing Stories</h3>
+                                <p class="text-lg">Adventure Awaits!</p>
+                            </div>
+                        </div>
+                        <div class="absolute -top-6 -right-6 text-6xl">🦋</div>
+                        <div class="absolute -bottom-6 -left-6 text-6xl">🎨</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="mission" class="py-20 bg-sky-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-purple-700 mb-4">Our Magical Mission 🎯</h2>
+                <div class="w-24 h-1 bg-amber-400 mx-auto rounded"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl p-8 shadow-lg fade-in hover:shadow-2xl transition">
+                    <div class="text-6xl mb-4">🎨</div>
+                    <h3 class="text-2xl font-bold text-purple-600 mb-4">Colorful Illustrations</h3>
+                    <p class="text-gray-700">
+                        Every page bursts with vibrant colors and friendly characters that make reading an exciting visual adventure!
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-3xl p-8 shadow-lg fade-in hover:shadow-2xl transition" style="transition-delay: 0.2s">
+                    <div class="text-6xl mb-4">📖</div>
+                    <h3 class="text-2xl font-bold text-purple-600 mb-4">Simple Language</h3>
+                    <p class="text-gray-700">
+                        We craft engaging stories with easy-to-understand language perfect for young readers aged 6-12 years old.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-3xl p-8 shadow-lg fade-in hover:shadow-2xl transition" style="transition-delay: 0.4s">
+                    <div class="text-6xl mb-4">🌍</div>
+                    <h3 class="text-2xl font-bold text-purple-600 mb-4">Learning Through Stories</h3>
+                    <p class="text-gray-700">
+                        From ancient myths to moral tales, from historical heroes to modern values - learning has never been this fun!
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-3xl p-8 md:p-12 text-white text-center fade-in">
+                <h3 class="text-3xl font-bold mb-4">Making Reading Fun & Educational!</h3>
+                <p class="text-xl max-w-3xl mx-auto">
+                    To make ancient Indian mythology accessible and inspiring for every child — where learning about the divine is not just educational, but joyful and heartwarming. 🚀
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Section -->
+    <section id="books" class="py-20 bg-green-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-purple-700 mb-4">Our Amazing Books 📚</h2>
+                <div class="w-24 h-1 bg-amber-400 mx-auto rounded"></div>
+                <p class="text-xl text-gray-700 mt-6">Digital PDF books filled with adventure, wisdom, and fun!</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="book-card bg-white rounded-3xl overflow-hidden shadow-lg fade-in">
+                    <div class="h-64 bg-gradient-to-br from-blue-400 to-purple-500 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-7xl mb-2">⚡</div>
+                            <h4 class="text-2xl font-bold">Ancient Tales</h4>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-purple-600 mb-2">Legends & Myths</h3>
+                        <p class="text-gray-700">Discover stories of gods, heroes, and magical creatures from cultures around the world!</p>
+                    </div>
+                </div>
+
+                <div class="book-card bg-white rounded-3xl overflow-hidden shadow-lg fade-in" style="transition-delay: 0.2s">
+                    <div class="h-64 bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-7xl mb-2">🦁</div>
+                            <h4 class="text-2xl font-bold">Moral Stories</h4>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-purple-600 mb-2">Fables & Wisdom</h3>
+                        <p class="text-gray-700">Learn important life lessons through clever animals and wise characters!</p>
+                    </div>
+                </div>
+
+                <div class="book-card bg-white rounded-3xl overflow-hidden shadow-lg fade-in" style="transition-delay: 0.4s">
+                    <div class="h-64 bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-7xl mb-2">🏰</div>
+                            <h4 class="text-2xl font-bold">History Tales</h4>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-purple-600 mb-2">Real Heroes & Events</h3>
+                        <p class="text-gray-700">Meet brave leaders, inventors, and change-makers who shaped our world!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center fade-in">
+                <a href="#" class="inline-block bg-amber-500 text-white px-10 py-4 rounded-full text-xl font-semibold hover:bg-amber-600 transition shadow-lg" aria-label="Download a free sample PDF">
+                    📥 Download Sample PDF
+                </a>
+                <p class="text-gray-600 mt-4">Get a free preview of our magical stories!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Author Section -->
+    <section id="author" class="py-20 bg-purple-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-purple-700 mb-4">Meet the Author ✍️</h2>
+                <div class="w-24 h-1 bg-amber-400 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in flex justify-center">
+                    <div class="w-80 h-80 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full flex items-center justify-center shadow-2xl">
+                        <div class="text-9xl">👩‍🏫</div>
+                    </div>
+                </div>
+
+                <div class="fade-in">
+                    <h3 class="text-3xl font-bold text-purple-700 mb-4">Jaya Kirran Singh</h3>
+                    <div class="space-y-4 text-gray-700 text-lg">
+                        <p>Author & Illustrator of Modern Mythological Tales for Children</p>
+                        <p>
+                            Children grow up with stories — stories that shape their imagination, values, and hearts.
+                            But in today’s fast-paced world, many little ones miss out on the rich treasures of India’s timeless mythology.<br>
+                            “The Sacred Stories of Lord Shiva for Kids” and other books in this series are created with a simple dream:
+                            to help children discover India’s ancient wisdom through fun, colorful, and heart-touching tales.
+                            Each story is written in a way that is easy to understand, beautifully illustrated, and full of life lessons —
+                            teaching values like kindness, courage, truth, and devotion, while gently introducing the world of gods, sages, and the magic of our mythology.<br>
+                            Through these stories, children not only learn about our cultural heritage,
+                            but also develop a sense of morality, respect, and spiritual curiosity — all while enjoying a delightful storytelling experience. ✨
+                        </p>
+                        <div class="bg-white rounded-2xl p-6 mt-6 border-2 border-purple-300">
+                            <p class="italic text-purple-600 font-semibold">
+                                "Every child deserves stories that inspire, educate, and spark their imagination. Let's explore the world of stories together!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-sky-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-purple-700 mb-4">Get in Touch! 💌</h2>
+                <div class="w-24 h-1 bg-amber-400 mx-auto rounded"></div>
+                <p class="text-xl text-gray-700 mt-6">Have questions? Want to share your thoughts? We'd love to hear from you!</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12 fade-in">
+                <form action="https://formspree.io/f/xwpranvr" method="POST" class="space-y-6">
+                    <input type="hidden" name="_next" value="https://vinaayamedia.netlify.app/thank-you.html">
+                    <div>
+                        <label class="block text-lg font-semibold text-purple-700 mb-2" for="name">Your Name 👤</label>
+                        <input type="text" id="name" name="name" class="w-full px-4 py-3 border-2 border-purple-200 rounded-xl focus:border-purple-500 focus:outline-none transition" placeholder="Enter your name" required aria-label="Your full name">
+                    </div>
+                    <div>
+                        <label class="block text-lg font-semibold text-purple-700 mb-2" for="email">Email Address 📧</label>
+                        <input type="email" id="email" name="email" class="w-full px-4 py-3 border-2 border-purple-200 rounded-xl focus:border-purple-500 focus:outline-none transition" placeholder="your@email.com" required aria-label="Your email address">
+                    </div>
+                    <div>
+                        <label class="block text-lg font-semibold text-purple-700 mb-2" for="message">Your Message 💬</label>
+                        <textarea id="message" name="message" rows="6" class="w-full px-4 py-3 border-2 border-purple-200 rounded-xl focus:border-purple-500 focus:outline-none transition" placeholder="Tell us what you think..." required aria-label="Your message"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-purple-600 text-white px-8 py-4 rounded-xl text-xl font-semibold hover:bg-purple-700 transition shadow-lg" aria-label="Send message">
+                        Send Message 🚀
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-purple-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <span class="text-3xl">📚</span>
+                        <span class="ml-2 text-2xl font-bold playful">Vinaaya Media</span>
+                    </div>
+                    <p class="text-purple-200">Making stories fun and accessible for every child!</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="#home" class="block text-purple-200 hover:text-white transition" aria-label="Go to Home section">Home</a>
+                        <a href="#mission" class="block text-purple-200 hover:text-white transition" aria-label="Go to Mission section">Mission</a>
+                        <a href="#books" class="block text-purple-200 hover:text-white transition" aria-label="Go to Books section">Books</a>
+                        <a href="#author" class="block text-purple-200 hover:text-white transition" aria-label="Go to Author section">Author</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Connect With Us</h4>
+                    <div class="space-y-2 mb-4">
+                        <a href="mailto:jayakirransingh@gmail.com" class="block text-purple-200 hover:text-white transition" aria-label="Email us">📧 jayakirransingh@gmail.com</a>
+                        <a href="tel:912041239303" class="block text-purple-200 hover:text-white transition" aria-label="Call us">📞 +91-2041239303</a>
+						<a href="https://wa.me/919175950901"   class="block text-purple-200 hover:text-green transition" aria-label="WhatsApp us" target="_blank" rel="noopener noreferrer">   💬 WhatsApp us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-purple-700 pt-8 text-center">
+                <p class="text-purple-200 mb-4">
+                    © 2025 Vinaaya Media. All rights reserved. Made with 💜 for curious minds.
+                </p>
+                <p class="text-lg font-semibold text-amber-300">
+                    Thank you for joining us on this magical journey! ✨
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
